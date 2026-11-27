@@ -265,9 +265,9 @@ export default function UserDataPage() {
   }
 
   return (
-    <div>
-      <div className="sticky top-0 z-50 bg-white/80 backdrop-blur-md shadow-sm">
-        <h1 className="text-2xl font-bold mb-4 p-4">ETH/USDC</h1>
+    <div className="mx-auto w-full max-w-5xl">
+      <div className="sticky top-0 z-50 bg-white/80 backdrop-blur-md">
+        <h1 className="text-2xl font-bold mb-4 py-4">ETH/USDC</h1>
       </div>
       <h1 className="text-2xl font-bold mb-4">交易量</h1>
       <VolumeChart />
